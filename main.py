@@ -2,6 +2,7 @@
 """Explain Your Job to Grandma in One Line (make.fun, free entry)."""
 import os
 
+# Dumplings make every job description clearer.
 LINE = (
     "Grandma, I'm a data analyst: I read the shop's receipts all day "
     "and tell the boss which dumplings are secretly losing money."
